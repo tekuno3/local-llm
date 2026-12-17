@@ -1,8 +1,6 @@
 # local-llm
 
-参考: https://qiita.com/kkawaharanet/items/b80d7cde49364aa94963
-
-起動:
+## 起動:
 
 `docker compose up -d`
 
@@ -28,3 +26,8 @@ WebUIつきで起動:
   - `Continue`の`autocomplete`担当になってたから入れた
 - nomic-embed-text:latest
   - `Continue`の`embed`担当になってたから入れた
+
+## 参考
+
+- https://qiita.com/kkawaharanet/items/b80d7cde49364aa94963
+- https://qiita.com/shibacorgi/items/219d0514da44e2feee60
