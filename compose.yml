@@ -27,10 +27,37 @@ services:
       - 3000:8080
     volumes:
       - ./open-webui/data:/app/backend/data
-    restart: always
     depends_on:
       - ollama
+      - searxng
+      - mcp-searxng
     environment:
       - OLLAMA_BASE_URL=http://ollama:11434
       - ENABLE_RAG_WEB_SEARCH=true
-      - RAG_WEB_SEARCH_ENGINE=duckduckgo
+      - RAG_WEB_SEARCH_ENGINE=searxng
+      - SEARXNG_QUERY_URL=http://searxng:8080
+  searxng:
+    image: searxng/searxng
+    container_name: searxng
+    ports:
+      - 8080:8080
+    volumes:
+      - ./searxng:/etc/searxng:rw
+    environment:
+      - SEARXNG_SETTINGS_PATH=/etc/searxng/settings.yml
+      - SEARXNG_SECRET=${SEARXNG_SECRET}
+  mcp-searxng:
+    image: isokoliuk/mcp-searxng
+    container_name: mcp-searxng
+    ports:
+      - "8081:8080"
+    environment:
+      - SEARXNG_URL=http://searxng:8080
+      - MCP_HTTP_PORT=8080
+      - MCP_HTTP_HOST=0.0.0.0
+      - MCP_HTTP_HARDEN=true
+      - MCP_HTTP_AUTH_TOKEN=${MCP_HTTP_AUTH_TOKEN}
+      - MCP_HTTP_ALLOWED_ORIGINS=${MCP_HTTP_ALLOWED_ORIGINS}
+      - MCP_HTTP_ALLOWED_HOSTS=${MCP_HTTP_ALLOWED_HOSTS:-mcp-searxng:8080,localhost:8081}
+    depends_on:
+      - searxng
