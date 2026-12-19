@@ -18,14 +18,14 @@ WebUIつきで起動:
 
 `docker exec -it ollama ollama list`
 
-## モデルのメモ
+## 使い方
 
-- gemma4:12b-it-qat
-  - サイズ小さめなので最初に入れた
-- qwen2.5-coder:1.5b-base
-  - `Continue`の`autocomplete`担当になってたから入れた
-- nomic-embed-text:latest
-  - `Continue`の`embed`担当になってたから入れた
+Continue拡張機能がコンフィグとルールを参照できるようにする
+
+```
+ln -sf ~/local-llm/continue/config.yaml ~/.continue/config.yaml
+ln -sf ~/local-llm/rules ~/.continue/rules
+```
 
 ## 参考
 
