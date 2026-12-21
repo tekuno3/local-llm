@@ -23,3 +23,10 @@ models:
     model: nomic-embed-text:latest
     roles:
       - embed
+mcpServers:
+  - name: SearXNG Search
+    type: streamable-http
+    url: http://localhost:8081/mcp
+    requestOptions:
+      headers:
+        Authorization: Bearer ${{ secrets.MCP_HTTP_AUTH_TOKEN }}

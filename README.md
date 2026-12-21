@@ -1,5 +1,7 @@
 # local-llm
 
+ローカルLLM + Open WebUI + SearXNG(& MCP) + Continue拡張機能コンフィグ
+
 ## 起動:
 
 `docker compose up -d`
@@ -20,11 +22,13 @@ WebUIつきで起動:
 
 ## 使い方
 
-Continue拡張機能がコンフィグとルールを参照できるようにする
+### Continue
+
+拡張機能がコンフィグとルールを参照できるようにする
 
 ```
-ln -sf ~/local-llm/continue/config.yaml ~/.continue/config.yaml
-ln -sf ~/local-llm/rules ~/.continue/rules
+ln -s ~/local-llm/continue-global ~/.continue
+ln -s ~/local-llm/.env ~/local-llm/continue-global/.env
 ```
 
 ## 参考
