@@ -35,3 +35,8 @@ ln -s ~/local-llm/.env ~/local-llm/continue-global/.env
 
 - https://qiita.com/kkawaharanet/items/b80d7cde49364aa94963
 - https://qiita.com/shibacorgi/items/219d0514da44e2feee60
+
+## TODO
+
+- [ ] 別リポジトリでここの設定を使う方法の検討
+- [ ] Clineに変更
