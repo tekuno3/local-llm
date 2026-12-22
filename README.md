@@ -39,4 +39,8 @@ ln -s ~/local-llm/.env ~/local-llm/continue-global/.env
 ## TODO
 
 - [ ] 別リポジトリでここの設定を使う方法の検討
+  1. 拡張機能のホスト？ -> WSL(Windows) vs Dev Containers
+  2. Dev Containersを使うならLLMのアクセス先を変えないといけない(環境変数)
 - [ ] Clineに変更
+  - なんとなくでContinueにしたがClineの方がメジャーっぽい
+  - よりメジャーなものを選ぶと情報が多くて色々やりやすいと思うので
