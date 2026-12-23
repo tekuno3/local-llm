@@ -22,14 +22,9 @@ WebUIつきで起動:
 
 ## 使い方
 
-### Continue
+### Cline 
 
-拡張機能がコンフィグとルールを参照できるようにする
-
-```
-ln -s ~/local-llm/continue-global ~/.continue
-ln -s ~/local-llm/.env ~/local-llm/continue-global/.env
-```
+TBA
 
 ## 参考
 
