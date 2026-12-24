@@ -40,3 +40,4 @@ Clineコンフィグをリンクにする
 - [ ] 別リポジトリでここの設定を使う方法の検討
   1. 拡張機能のホスト？ -> WSL(Windows) vs Dev Containers
   2. Dev Containersを使うならLLMのアクセス先を変えないといけない(環境変数)
+- [ ] Clineの設定はDotfilesに分離する
