@@ -24,7 +24,11 @@ WebUIつきで起動:
 
 ### Cline 
 
-TBA
+Clineコンフィグをリンクにする
+
+`ln -s ~/local-llm/cline-global .cline`
+
+`cline-global/data`以下のexampleをコピーして使用する
 
 ## 参考
 

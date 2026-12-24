@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "modes": {},
+  "providers": {
+    "ollama": {
+      "settings": {
+        "provider": "ollama",
+        "model": "gemma4:12b-it-qat"
+      },
+      "tokenSource": "manual"
+    }
+  }
+}
