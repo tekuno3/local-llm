@@ -1,6 +1,6 @@
 # local-llm
 
-ローカルLLM + Open WebUI + SearXNG(& MCP) + Continue拡張機能コンフィグ
+ローカルLLM + Open WebUI + SearXNG(& MCP)
 
 ## 起動:
 
@@ -10,7 +10,7 @@ WebUIつきで起動:
 
 `docker compose --profile webui up -d`
 
-## モデルのインストール/確認
+## モデルのインストール/確認@Ollama
 
 インストール
 
@@ -20,24 +20,7 @@ WebUIつきで起動:
 
 `docker exec -it ollama ollama list`
 
-## 使い方
-
-### Cline 
-
-Clineコンフィグをリンクにする
-
-`ln -s ~/local-llm/cline-global .cline`
-
-`cline-global/data`以下のexampleをコピーして使用する
-
 ## 参考
 
 - https://qiita.com/kkawaharanet/items/b80d7cde49364aa94963
 - https://qiita.com/shibacorgi/items/219d0514da44e2feee60
-
-## TODO
-
-- [ ] 別リポジトリでここの設定を使う方法の検討
-  1. 拡張機能のホスト？ -> WSL(Windows) vs Dev Containers
-  2. Dev Containersを使うならLLMのアクセス先を変えないといけない(環境変数)
-- [ ] Clineの設定はDotfilesに分離する
